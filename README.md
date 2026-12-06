@@ -93,9 +93,7 @@ The report has **one page ("Sales Dashboard")** with the following sections.
 3. Use the slicers at the top to filter the data.
 4. Click on any chart element to see the other visuals update.
 
-```bash
-git clone https://github.com/<your-username>/<your-repo-name>.git
-```
+
 
 ---
 
