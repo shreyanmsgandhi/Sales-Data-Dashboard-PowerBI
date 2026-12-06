@@ -4,8 +4,6 @@ An interactive Power BI dashboard that gives a quick view of sales performance. 
 
 ![Dashboard Preview](images/dashboard.png)
 
-> 📌 Add a screenshot of your dashboard to an `images` folder and name it `dashboard.png`.
-
 ---
 
 ## 🎯 Project Objective
@@ -112,11 +110,6 @@ git clone https://github.com/<your-username>/<your-repo-name>.git
 
 ---
 
-## 👤 Author
-
-**Shreyans**
-Aspiring Data Analyst | SQL • Power BI • Python
-📍 Chennai, India
 
 🔗 [LinkedIn](https://www.linkedin.com/in/your-profile) | 📧 your-email@example.com
 
