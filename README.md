@@ -82,7 +82,6 @@ The report has **one page ("Sales Dashboard")** with the following sections.
 - **Online Store** brings the largest share of revenue (about 40%), followed by Corporate (about 28%).
 - **Camping** has the highest contribution to both revenue (about 31%) and gross profit (about 29%), followed by Hiking.
 
-> Note: currency is not stored in the data, so the $ sign is only an assumption. Change it if your data uses another currency.
 
 ---
 
@@ -106,11 +105,4 @@ The report has **one page ("Sales Dashboard")** with the following sections.
 └── README.md
 ```
 
----
 
-
-🔗 [LinkedIn](https://www.linkedin.com/in/your-profile) | 📧 your-email@example.com
-
----
-
-⭐ If you found this project helpful, please give it a star!
